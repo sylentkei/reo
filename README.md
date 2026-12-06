@@ -18,7 +18,7 @@
 
 <p align="center">
   <a href="https://github.com/sylentkei/reo/releases/latest"><b>⬇️ REO kostenlos laden</b></a> &nbsp;·&nbsp;
-  <a href="#-so-funktioniert-reo-video"><b>▶️ Video ansehen</b></a> &nbsp;·&nbsp;
+  <a href="https://www.youtube.com/watch?v=DfxgfFofz48"><b>▶️ Video ansehen</b></a> &nbsp;·&nbsp;
   <a href="https://ko-fi.com/sorasonic"><b>☕ Trinkgeld geben</b></a>
 </p>
 
@@ -49,8 +49,11 @@ Windows fragt beim ersten Start eventuell nach, weil die Setup-Datei (noch) nich
 
 ## ▶️ So funktioniert REO (Video)
 
-Die komplette Anleitung in knapp vier Minuten – vom Einrichten bis zum Steuerpaket:
-**[REO-Guide.mp4 ansehen](https://github.com/sylentkei/reo/releases/latest/download/REO-Guide.mp4)** (im aktuellen Release).
+Die komplette Anleitung – vom Einrichten bis zum Steuerpaket. Klick aufs Bild:
+
+<p align="center">
+  <a href="https://www.youtube.com/watch?v=DfxgfFofz48"><img src="docs/video_vorschau.jpg" alt="Video: So funktioniert REO" width="85%"></a>
+</p>
 
 ## 📸 So sieht REO aus
 
