@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect x="16" y="16" width="480" height="480" rx="112" fill="#2D2B27"/>
+  <!-- Kassenbon mit gezackter Abrisskante -->
+  <path d="M146 84 H366 V404 L344 426 L322 404 L300 426 L278 404 L256 426 L234 404 L212 426 L190 404 L168 426 L146 404 Z" fill="#F4EFE5"/>
+  <rect x="182" y="128" width="148" height="14" rx="7" fill="#C9C1B1"/>
+  <rect x="182" y="164" width="100" height="14" rx="7" fill="#C9C1B1"/>
+  <rect x="300" y="164" width="30" height="14" rx="7" fill="#C9C1B1"/>
+  <rect x="182" y="200" width="118" height="14" rx="7" fill="#C9C1B1"/>
+  <rect x="314" y="200" width="16" height="14" rx="7" fill="#C9C1B1"/>
+  <rect x="182" y="244" width="148" height="4" rx="2" fill="#C9C1B1"/>
+  <text x="256" y="364" text-anchor="middle" font-family="Yu Gothic" font-weight="bold" font-size="104" fill="#D97757">税</text>
+</svg>

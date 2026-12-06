@@ -1,0 +1,16 @@
+name: 💡 Idee oder Wunsch
+description: Schlag eine neue Funktion oder Verbesserung vor.
+labels: ["Wunsch"]
+body:
+  - type: textarea
+    id: idee
+    attributes:
+      label: Was wünschst du dir?
+      placeholder: Es wäre toll, wenn REO …
+    validations:
+      required: true
+  - type: textarea
+    id: warum
+    attributes:
+      label: Wofür brauchst du das?
+      description: Ein kurzes Beispiel aus deinem Alltag hilft sehr.

@@ -1,0 +1,19 @@
+LIZENZEN DER VERWENDETEN BAUSTEINE
+==================================
+
+REO verwendet die folgenden Open-Source-Bausteine. Vielen Dank an alle Beteiligten!
+
+• Qt for Python (PySide6) und Qt 6 6.12.1 – LGPL-3.0 (Qt: LGPL-3.0) – https://www.qt.io / https://code.qt.io
+• Shiboken6 6.12.1 – LGPL-3.0 – https://code.qt.io/pyside/pyside-setup
+• Pillow 13.0.0 – MIT-CMU – https://python-pillow.org
+• watchdog 7.1.1 – Apache-2.0 – https://github.com/gorakhargosh/watchdog
+• truststore 0.10.5 – MIT – https://github.com/sethmlarson/truststore
+• pywinrt 4.2.1 – MIT – https://github.com/pywinrt/pywinrt
+• PyInstaller (Startprogramm) 6.22.3 – GPL-2.0+ mit Ausnahme für gebündelte Programme – https://pyinstaller.org
+• Python 3.14.7 – PSF License – https://www.python.org
+• Schriften Inter, JetBrains Mono, Bricolage Grotesque – SIL Open Font License 1.1 (siehe Schriften-LIZENZ.txt)
+• QR-Code-Erzeugung nach Project Nayuki (QR Code generator library) – MIT – Copyright (c) Project Nayuki, https://www.nayuki.io/page/qr-code-generator-library
+• Texterkennung: Windows.Media.Ocr (Bestandteil von Windows, nicht mitgeliefert)
+
+Qt / PySide6 (LGPL-3.0): Die Qt-Bibliotheken liegen als eigene Dateien im Programmordner (_internal\PySide6) und dürfen durch eigene, kompatible Fassungen ersetzt werden. Den Quellcode von Qt und PySide6 gibt es unter https://code.qt.io. Auf Anfrage senden wir ihn dir auch zu.
+

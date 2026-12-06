@@ -1,0 +1,16 @@
+.venv/
+build/
+dist/
+__pycache__/
+*.pyc
+*.spec
+installer/version.txt
+installer/img/
+installer/Lizenzbedingungen.txt
+assets/ablage.ico
+assets/kuratax.ico
+video/
+tools/video/
+website-deploy/
+.wrangler/
+TODO_VEROEFFENTLICHEN.md

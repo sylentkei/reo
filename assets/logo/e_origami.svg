@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect x="16" y="16" width="480" height="480" rx="112" fill="#F4F1EA"/>
+  <!-- gefaltetes Blatt: Grundfläche + umgeschlagene Ecke, geometrisch -->
+  <path d="M120 120 H392 V280 L280 392 H120 Z" fill="#2D2B27"/>
+  <path d="M392 280 L280 392 L280 280 Z" fill="#D97757"/>
+  <path d="M280 280 L392 280 L280 392 Z" fill="#B4552F" opacity="0.0"/>
+  <rect x="160" y="168" width="140" height="18" rx="9" fill="#F4F1EA" opacity="0.9"/>
+  <rect x="160" y="212" width="96" height="18" rx="9" fill="#F4F1EA" opacity="0.55"/>
+</svg>

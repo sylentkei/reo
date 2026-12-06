@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect x="16" y="16" width="480" height="480" rx="112" fill="#2D2B27"/>
+  <path d="M150 96 H306 L370 160 V416 H150 Z" fill="#F2EEE4"/>
+  <path d="M306 96 L370 160 H306 Z" fill="#D8D1C2"/>
+  <rect x="184" y="196" width="128" height="16" rx="8" fill="#B8B1A2"/>
+  <rect x="184" y="236" width="96" height="16" rx="8" fill="#B8B1A2"/>
+  <rect x="184" y="276" width="112" height="16" rx="8" fill="#B8B1A2"/>
+  <circle cx="352" cy="372" r="82" fill="#D97757"/>
+  <circle cx="352" cy="372" r="68" fill="none" stroke="#FBF5EC" stroke-width="6"/>
+  <text x="352" y="408" text-anchor="middle" font-family="Yu Mincho" font-weight="bold" font-size="100" fill="#FBF5EC">税</text>
+</svg>

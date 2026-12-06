@@ -1,0 +1,38 @@
+name: 🐞 Fehler melden
+description: Etwas funktioniert nicht wie erwartet.
+labels: ["Fehler"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Danke, dass du hilfst, REO besser zu machen!
+        **Bitte keine echten Rechnungen, Namen, Adressen oder Kontodaten hochladen.** Schwärze Screenshots vorher.
+  - type: input
+    id: version
+    attributes:
+      label: REO-Version
+      description: Steht unter Einstellungen → Über REO.
+      placeholder: z. B. 0.22.5
+    validations:
+      required: true
+  - type: dropdown
+    id: windows
+    attributes:
+      label: Windows
+      options: ["Windows 11", "Windows 10"]
+    validations:
+      required: true
+  - type: textarea
+    id: was
+    attributes:
+      label: Was ist passiert?
+      description: Was hast du gemacht, was hast du erwartet, was kam stattdessen?
+      placeholder: "1. Ich klicke auf …\n2. Dann …\n3. Erwartet: … / Tatsächlich: …"
+    validations:
+      required: true
+  - type: textarea
+    id: log
+    attributes:
+      label: Fehlermeldung (optional)
+      description: Inhalt von %APPDATA%\REO\error.log, falls vorhanden.
+      render: text

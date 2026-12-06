@@ -1,0 +1,16 @@
+Schriften in REO (wie auf sorasonic.eu)
+
+- Bricolage Grotesque (BricolageDisplay-Bold.ttf, BricolageDisplay-ExtraBold.ttf)
+  Copyright The Bricolage Grotesque Project Authors (https://github.com/ateliertriay/bricolage)
+  Hier als feste Schnitte (Bold/ExtraBold) aus der variablen Schrift erzeugt, Latin-Teilmenge,
+  Familienname "Bricolage Display".
+- Inter (Inter-Variable.ttf)
+  Copyright The Inter Project Authors (https://github.com/rsms/inter)
+- JetBrains Mono (JetBrainsMono-Variable.ttf)
+  Copyright The JetBrains Mono Project Authors (https://github.com/JetBrains/JetBrainsMono)
+
+Alle drei stehen unter der SIL Open Font License, Version 1.1.
+Den vollständigen Lizenztext gibt es unter https://openfontlicense.org/open-font-license-official-text/
+und in den jeweiligen Projekten (OFL.txt / LICENSE.txt). Er muss bei einer Weitergabe der Schriftdateien beiliegen.
+
+Die Schriften werden mit REO ausgeliefert und nicht einzeln verkauft.

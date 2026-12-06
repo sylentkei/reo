@@ -1,0 +1,27 @@
+# Zeilen mit # am Anfang sind Notizen für dich und erscheinen nirgends.
+# Kurzfassung für die App. Die ausführliche Fassung steht auf der Website (datenschutz.html).
+DATENSCHUTZ IN REO – KURZ UND EHRLICH
+
+Verantwortlich: {anbieter}
+Ausführliche Datenschutzerklärung: {datenschutz_url}
+
+Deine Dokumente bleiben auf deinem PC.
+REO hat kein Benutzerkonto, keine Cloud und sammelt keine Nutzungsdaten (keine Analyse, keine Werbung, keine Absturzberichte). Rechnungen, Texterkennung, Steuer-Auswertung und Einstellungen werden nur lokal auf deinem Gerät gespeichert und verarbeitet. Die Texterkennung nutzt die in Windows eingebaute Funktion und läuft ebenfalls auf deinem PC.
+
+WANN REO DAS NETZWERK NUTZT
+
+REO arbeitet grundsätzlich ohne Internet. Es gibt genau zwei Ausnahmen, und beide passieren nur, wenn du sie selbst auslöst:
+
+1. Wechselkurse (nur wenn du bei einer Rechnung in Fremdwährung auf „Kurs vorschlagen“ klickst)
+REO lädt dann die öffentliche Kurstabelle der Europäischen Zentralbank (www.ecb.europa.eu), höchstens einmal am Tag. Dabei wird technisch bedingt deine IP-Adresse an die EZB übertragen. Es werden keine Dokumente, Beträge oder sonstigen Daten von dir gesendet. Die Tabelle wird danach auf deinem PC gespeichert und ohne Internet genutzt. Für die EZB gelten deren Datenschutzhinweise.
+
+2. Handy-Scan (Zusatzfunktion, standardmäßig aus; nur solange das Fenster „Handy-Scan“ offen ist)
+REO startet dann einen kleinen Empfänger in deinem eigenen Netzwerk (WLAN), damit dein Handy Fotos direkt an deinen PC schicken kann. Die Fotos gehen nicht über das Internet und nicht über fremde Server. Die Verbindung ist durch eine zufällige Geheim-Adresse geschützt, aber nicht verschlüsselt (http). Nutze den Handy-Scan deshalb nur in deinem eigenen, vertrauenswürdigen WLAN – nicht in öffentlichen WLANs. Windows fragt beim ersten Start eventuell nach einer Firewall-Freigabe.
+
+Sonst nichts: REO prüft nicht selbstständig auf Updates und sendet nichts im Hintergrund.
+
+E-Mail-Entwürfe (z. B. Zahlungserinnerungen) öffnet REO in deinem eigenen Mailprogramm; verschickt wird nur, was du dort selbst absendest.
+
+Unterstützen über Ko-fi: Der Knopf „REO unterstützen“ öffnet nur die Ko-fi-Seite in deinem Browser. REO selbst überträgt dabei nichts. Ob und wie viel du gibst, entscheidest du auf Ko-fi; dort gelten die Datenschutzhinweise von Ko-fi und des Zahlungsdienstes (PayPal oder Karte).
+
+Download und Updates bekommst du von der Website; dort gilt deren Datenschutzerklärung.

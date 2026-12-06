@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect x="16" y="16" width="480" height="480" rx="112" fill="#F4F1EA"/>
+  <!-- runder Namensstempel (Maru-Hanko) mit einem Zeichen: in klein gut lesbar -->
+  <circle cx="256" cy="256" r="172" fill="#C6613F"/>
+  <circle cx="256" cy="256" r="146" fill="none" stroke="#F4F1EA" stroke-width="12"/>
+  <text x="256" y="322" text-anchor="middle" font-family="Yu Gothic" font-weight="bold" font-size="190" fill="#F4F1EA">税</text>
+</svg>
