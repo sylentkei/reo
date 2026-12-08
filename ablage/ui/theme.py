@@ -521,20 +521,6 @@ def logo_pixmap(size: int, variant: str = "dark", ratio: float = 1.0) -> QPixmap
     return pm
 
 
-def brand_logo_pixmap(height: int, ratio: float = 1.0, light: bool = False) -> QPixmap:
-    """REO-Logo im Sorasonic-Glitch-Stil (RE weiß bzw. im hellen Modus fast schwarz, O orange)."""
-    import sys
-    from pathlib import Path
-    base = Path(getattr(sys, "_MEIPASS", Path(__file__).resolve().parents[2]))
-    f = base / "assets" / "logo" / ("reo_logo_glitch_light.png" if light else "reo_logo_glitch.png")
-    pm = QPixmap(str(f))
-    if pm.isNull():
-        return QPixmap()
-    pm = pm.scaledToHeight(int(height * ratio), Qt.TransformationMode.SmoothTransformation)
-    pm.setDevicePixelRatio(ratio)
-    return pm
-
-
 def side_logo_pixmap(height: int, ratio: float = 1.0, light: bool = False) -> QPixmap:
     """Pillen-Logo „reo“ in den Farben des aktiven Designs, mit Luft oben für die Seitenleiste."""
     from PySide6.QtCore import QRectF as _R
